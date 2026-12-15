@@ -1,13 +1,17 @@
 # Kroma Desktop releases
 
-Official binary-only releases for Kroma Desktop by Quivr.
+Official [Kroma Desktop downloads](https://github.com/Quivr-stream/kroma-desktop-releases/releases/latest) by Quivr.
 
-Download the current version from [the latest release](https://github.com/Quivr-stream/kroma-desktop-releases/releases/latest).
+Kroma Desktop 2.0.0 uses Rust and GPUI. Install it manually and sign in again with Quivr. The 1.x update channel is separate.
 
-Current packages are Windows x64 (unsigned installer), Linux x64 AppImage/DEB, and a locally installable Flatpak bundle. macOS is outside the current release scope. The Flatpak is not a Flathub store release; its local installation/update is manual.
+- **Windows x64** — Extract the unsigned portable ZIP and run `kroma-desktop.exe`.
+- **Linux x86_64** — Install the downloaded Flatpak bundle with Flathub configured for the GNOME 51 runtime. The application itself is distributed on GitHub.
 
-Application source and the active build/publication pipeline remain private in `Quivr-stream/kroma-desktop`. This repository hosts downloads, checksums and matching third-party source archives. GitHub's automatic source ZIP/TAR files refer to this download repository, not the proprietary application source.
+```sh
+flatpak install --user ./Kroma-Desktop-2.0.0-linux-flatpak-x64.flatpak
+flatpak run stream.quivr.kroma-desktop
+```
 
-Windows 1.0.x installations can discover newer stable versions through Kroma's updater. Internal 2.4.x installations need a manual install of the public version because their version compares higher than 1.0.x. Linux AppImage in-place updates require a writable AppImage location; DEB packages can be installed with the system package manager.
+The previous installer, AppImage and DEB remain available in [v1.0.1](https://github.com/Quivr-stream/kroma-desktop-releases/releases/tag/v1.0.1).
 
-Release artifacts are bound to a pinned source revision and platform build receipts. Successful builds do not establish runtime compatibility with every Linux distribution, desktop environment or audio device.
+Application source and the build workflow remain private in `Quivr-stream/kroma-desktop`. This repository hosts downloads, SHA-256 checksums, license notices and matching third-party source archives. GitHub's automatic source archives refer to this download repository.
