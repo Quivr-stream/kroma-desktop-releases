@@ -2,13 +2,13 @@
 
 Official [Kroma Desktop downloads](https://github.com/Quivr-stream/kroma-desktop-releases/releases/latest) by Quivr.
 
-Kroma Desktop 2.0.1 uses Rust and GPUI. Install updates manually. When upgrading from 1.x, sign in again with Quivr. The 1.x update channel is separate.
+Kroma Desktop 2.0.2 uses Rust and GPUI. Install updates manually. When upgrading from 1.x, sign in again with Quivr. The 1.x update channel is separate.
 
 - **Windows x64** — Extract the unsigned portable ZIP and run `kroma-desktop.exe`.
 - **Linux x86_64** — Install the downloaded Flatpak bundle with Flathub configured for the GNOME 51 runtime. The application itself is distributed on GitHub.
 
 ```sh
-flatpak install --user ./Kroma-Desktop-2.0.1-linux-flatpak-x64.flatpak
+flatpak install --user ./Kroma-Desktop-2.0.2-linux-flatpak-x64.flatpak
 flatpak run stream.quivr.kroma-desktop
 ```
 
